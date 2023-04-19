@@ -1,1 +1,7 @@
-Welcome to the web wiki!
+# システム開発の備忘録
+システム管理などに関する情報や、躓いたところなどの備忘録
+
+## Java
+
+## Tools
+* [[サクラエディタ|SakuraEditor]]
